@@ -1,0 +1,7 @@
+node_modules/
+dist/
+coverage/
+*.tsbuildinfo
+
+# Pi skill-creator durable local run artifacts; not intended for commit.
+.pi/skill-creator/runs/
